@@ -1,4 +1,6 @@
-`
+## Coingecko x sunny
+
+```
 curl 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cftx-token%2Cethereum%2Csaber%2Cserum%2Cterra-luna%2Csolana&vs_currencies=usd' \
   -H 'authority: api.coingecko.com' \
   -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.69 Safari/537.36' \
@@ -12,6 +14,22 @@ curl 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Cftx-token%2Cet
   -H 'accept-language: en-US,en;q=0.9' \
   -H 'if-none-match: W/"18bacfa5de1887034d2787cb76be306f"' \
   --compressed
-`
+```
 
 See [https://github.com/SunnyAggregator/react-coingecko](https://github.com/SunnyAggregator/react-coingecko)
+
+##ExchangeRatesAPi IO (backoffice, 250/month
+
+```
+http://api.exchangeratesapi.io/v1/
+```
+
+```
+curl 'http://api.exchangeratesapi.io/v1/2021-11-19?access_key=7d4372d1fed613740d89636b078d3c98&symbols=usd'
+{"success":true,"timestamp":1637366399,"historical":true,"base":"EUR","date":"2021-11-19","rates":{"USD":1.128026}}
+```
+
+API Key : `7d4372d1fed613740d89636b078d3c98`
+Endpoint: `http://api.exchangeratesapi.io/v1/latest?access_key=7d4372d1fed613740d89636b078d3c98`
+
+See [https://manage.exchangeratesapi.io/quickstart](https://exchangeratesapi.io/)

@@ -10,7 +10,7 @@
 
 [movements.uml](https://github.com/nurcu/curcudb/blob/main/movments.uml)
 
-![Movements](https://www.planttext.com/api/plantuml/svg/j98zRiCm38Ltde9p0TyXwDwj5w0L8XKgKOB8_XXnJjQXH-eLAZkE8pTTEbI303uIUkyZzFNnkLEZOYyn09YtmFYGNZcoc0BKszk0EQatdqJn28Xtg5Qy7F2DGc1hbLoI9PT2gv7gFDJLSwC_3fdXj1fP8L5oltZPkzzlwlJCqWez1HB7yuEJsMRu-kpINriwn7x96vFmWEw9vC2Da8jtRLt8fXANSiQuFvlFK-OZrvN6Z7M35Uswl77ikl6uWLp9b_W_gVz2UOFIDwd-YUKI6m1sBFlf5tq3003__mC0)
+![Movements](https://www.planttext.com/api/plantuml/png/d98zRiCm38Ltde9p0TyXwDwj5w0LDXKYaOB4_XXnJzOXHyeLehYEApTTMWq2-4JmlO_GwVEuAKRPNc80C6-1yK5VER9O0QYtjm6JPdlIuBNW0H3li5ZsiiCt2e6jLL9MKwUXrQYKgQchvqP_71B3n-9acQIGCw_omylU_NPLwvwb5NeA98wdWHUpLVFtsFbzUIf3xEUyKOK7TCyaEsw4bBrhwqnsAN4k9upxB_EfotpakjEOiAwmeZNR6yUk6myhoWLzpd_5NatvB_SDND_a_3lThp3Nt02mOTdMZtG6003__mC0)
 
 [Biff](https://docs.google.com/spreadsheets/d/1qga0YMSRTGt1nuvrQ-vEhA4AXeNck3PY1D1PKCdmt8U/edit?usp=sharing)
 

@@ -44,3 +44,9 @@ API Key : `7d4372d1fed613740d89636b078d3c98`
 Endpoint: `http://api.exchangeratesapi.io/v1/latest?access_key=7d4372d1fed613740d89636b078d3c98`
 
 See [https://manage.exchangeratesapi.io/quickstart](https://exchangeratesapi.io/)
+
+
+### APE Board
+
+curl 'https://api.apeboard.finance/beefyArbitrum/0x68Ee959F2c67Ae3b93e9919cFF06905C74Fabf1c'   -H 'passcode: 5a102a34f60fa7ec9d643a8a0e72cab9'
+curl 'https://api.apeboard.finance/wallet/matic/0xd4c8c58e8a69dd71249b4b29350a847d67e00caf' -H 'passcode: 5a102a34f60fa7ec9d643a8a0e72cab9' 

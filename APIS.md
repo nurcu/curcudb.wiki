@@ -36,8 +36,7 @@ curl 'http://api.exchangeratesapi.io/v1/2021-11-19?access_key=7d4372d1fed613740d
 ```
 
 ```
-curl 'http://api.exchangeratesapi.io/v1/2021-11-19?access_key=7d4372d1fed613740d89636b078d3c98&symbols=usd'
-{"success":true,"timestamp":1637366399,"historical":true,"base":"EUR","date":"2021-11-19","rates":{"USD":1.128026}}
+curl 'http://api.exchangeratesapi.io/v1/2021-11-19?access_key=7d4372d1fed613740d89636b078d3c98&symbols=usd' {"success":true,"timestamp":1637366399,"historical":true,"base":"EUR","date":"2021-11-19","rates":{"USD":1.128026}}
 ```
 
 API Key : `7d4372d1fed613740d89636b078d3c98`
